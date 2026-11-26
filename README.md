@@ -37,7 +37,7 @@ The store sells steadily all year, but a lot of the money never arrives, half th
 
 ### The Five Biggest Findings
 
-1. **About 8.5 million in orders was never paid, and those 3,000 orders never reached the customer.** Only about 34 million of the 42.5 million actually came in.
+1. **About 8.5 million in orders, 1 in 5, hasn't been paid.** Only about 34 million of the 42.5 million actually came in.
 2. **Half the customers never came back for a second order.**
 3. **About 9 million in revenue depends on suppliers whose products customers rate poorly.**
 4. **Delivery takes a week, and 3 of those days are spent in our own warehouse.**
